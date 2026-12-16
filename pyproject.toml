@@ -1,0 +1,29 @@
+[project]
+name = "dawam"
+version = "1.0.0"
+description = "Daily order and payment tracking app"
+authors = [
+  {name = "AbdoNgma", email = "00abdongma100100@email.com"}
+]
+dependencies = [
+    "flet",
+    "flet-permission-handler",
+    "flet-webview"
+]
+
+[tool.flet]
+product = "dawam"
+org = "com.abdongma.dawam"
+company = "NgmaScript"
+copyright = "Copyright © 2026 NgmaScript"
+icon = "assets/icon.png"
+
+[tool.flet.android.permission]
+"android.permission.MANAGE_EXTERNAL_STORAGE" = true
+
+[tool.flet.android.manifest_application]
+usesCleartextTraffic = "true"
+
+[tool.flet.android.splash]
+color = "#121212"
+dark_color = "#121212"
